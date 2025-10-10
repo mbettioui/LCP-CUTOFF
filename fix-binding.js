@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",(function(){const t=document.querySelectorAll(".add-to-cart");t.forEach((function(t){t.classList.add("add-panier")})),console.log(`${t.length} bouton(s) "add-to-cart"`)}));
